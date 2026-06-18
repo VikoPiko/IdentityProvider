@@ -1,4 +1,4 @@
-﻿namespace IdentityProvider.Application.Auth.Login
+﻿namespace K2.Application.Auth.Login
 {
     public sealed record LoginCommand(
         string Email,

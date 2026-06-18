@@ -1,6 +1,6 @@
 ﻿using System.Text.Json.Serialization;
 
-namespace IdentityProvider.Infrastructure.Security
+namespace K2.Infrastructure.Security
 {
     public sealed record IdToken
     {

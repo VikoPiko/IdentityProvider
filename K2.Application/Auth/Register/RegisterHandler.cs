@@ -3,7 +3,7 @@ using K2.Application.Abstractions.Repositories;
 using K2.Domain.Entities.User;
 using K2.Domain.Extensions;
 
-namespace IdentityProvider.Application.Auth.Register
+namespace K2.Application.Auth.Register
 {
     public sealed class RegisterHandler(
         IUserRepository _userRepository,

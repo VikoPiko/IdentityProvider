@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace IdentityProvider.Infrastructure.Security
+﻿namespace K2.Infrastructure.Security
 {
     internal class RefreshToken
     {

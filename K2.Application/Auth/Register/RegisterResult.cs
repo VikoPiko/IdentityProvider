@@ -1,4 +1,4 @@
-﻿namespace IdentityProvider.Application.Auth.Register
+﻿namespace K2.Application.Auth.Register
 {
     public sealed class RegisterResult
     {

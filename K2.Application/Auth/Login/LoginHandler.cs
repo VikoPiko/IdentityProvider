@@ -2,7 +2,7 @@
 using K2.Application.Abstractions.Repositories;
 using K2.Domain.Extensions;
 
-namespace IdentityProvider.Application.Auth.Login
+namespace K2.Application.Auth.Login
 {
     public sealed class LoginHandler(
         IPasswordHasher passwordHasher,

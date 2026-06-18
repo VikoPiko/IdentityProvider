@@ -7,8 +7,14 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
+    <PackageReference Include="Npgsql" Version="10.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\K2.Application\K2.Application.csproj" />
     <ProjectReference Include="..\K2.Domain\K2.Domain.csproj" />
+    <ProjectReference Include="..\K2.Persistence\K2.Persistence.csproj" />
   </ItemGroup>
 
 </Project>

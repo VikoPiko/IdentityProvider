@@ -1,7 +1,7 @@
 ﻿using K2.Domain.Entities.User;
 using Microsoft.EntityFrameworkCore;
 
-namespace IdentityProvider.Persistence.DatabaseContext
+namespace K2.Persistence.DatabaseContext
 {
     public sealed class IdentityDbContext : DbContext
     {

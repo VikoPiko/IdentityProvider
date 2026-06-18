@@ -1,6 +1,6 @@
-﻿using IdentityProvider.Application.Abstractions;
+﻿using K2.Application.Abstractions;
 
-namespace IdentityProvider.Infrastructure.Security
+namespace K2.Infrastructure.Security
 {
     public sealed class PasswordHasher : IPasswordHasher
     {
@@ -9,7 +9,7 @@ namespace IdentityProvider.Infrastructure.Security
             return BCrypt.Net.BCrypt.EnhancedHashPassword(password);
         }
 
-        public bool VerifyHashedPassword(string password, string passwordHash)
+        public bool VerifyPasswordMatch(string password, string passwordHash)
         {
             return BCrypt.Net.BCrypt.EnhancedVerify(password, passwordHash);
         }

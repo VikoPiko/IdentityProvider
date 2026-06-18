@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace IdentityProvider.Application.Auth.Logout
+﻿namespace K2.Application.Auth.Logout
 {
     internal class LogoutCommand
     {

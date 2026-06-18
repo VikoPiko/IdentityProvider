@@ -1,4 +1,4 @@
-﻿namespace IdentityProvider.Application.Auth.Token
+﻿namespace K2.Application.Auth.Token
 {
     public sealed record TokenRequest(
     string grant_type,

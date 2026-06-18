@@ -1,7 +1,7 @@
-﻿using IdentityProvider.Application.Abstractions.Repositories;
-using IdentityProvider.Persistence.DatabaseContext;
+﻿using K2.Application.Abstractions.Repositories;
+using K2.Persistence.DatabaseContext;
 
-namespace IdentityProvider.Persistence
+namespace K2.Persistence
 {
     public sealed class UnitOfWork(
         IdentityDbContext _context) : IUnitOfWork

@@ -1,16 +1,16 @@
-﻿using IdentityProvider.Persistence.DatabaseContext;
-using K2.Application.Abstractions.Repositories;
+﻿using K2.Application.Abstractions.Repositories;
 using K2.Domain.Entities.User;
 using K2.Domain.Exceptions;
+using K2.Persistence.DatabaseContext;
 using Microsoft.EntityFrameworkCore;
 
-namespace IdentityProvider.Persistence.Repositories
+namespace K2.Persistence.Repositories
 {
     public sealed class UserRepository(
         IdentityDbContext _context,
         IUnitOfWork _unitOfWork) : IUserRepository
     {
-        public async Task<User> CreateUser(User user, CancellationToken cancellationToken)
+        public async Task<User?> CreateUser(User user, CancellationToken cancellationToken)
         {
             var existingUser = await _context.Users
                 .AsNoTracking()
