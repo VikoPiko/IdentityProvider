@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>cbb99e17-b985-4f1f-ac33-0c57227ed5aa</UserSecretsId>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.9" />
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.23.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\K2.Application\K2.Application.csproj" />
+    <ProjectReference Include="..\K2.Domain\K2.Domain.csproj" />
+    <ProjectReference Include="..\K2.Infrastructure\K2.Infrastructure.csproj" />
+    <ProjectReference Include="..\K2.Persistence\K2.Persistence.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="K2.Application/K2.Application.csproj" />
+  <Project Path="K2.Cryptography/K2.Cryptography.csproj" />
+  <Project Path="K2.Domain/K2.Domain.csproj" />
+  <Project Path="K2.Infrastructure/K2.Infrastructure.csproj" />
+  <Project Path="K2.Persistence/K2.Persistence.csproj" />
+  <Project Path="K2/K2.csproj" />
+</Solution>
